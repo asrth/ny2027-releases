@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.0.3/ny2027-pos-1.0.3.apk",
-  "sha256": "58dd1336b4c5da316f2615647a95ccd157429b2b378f78800020fc659abde584",
-  "notes": "NY2027 POS v1.0.3 — ธีม Calm Mint+"
+  "version": "1.1.0",
+  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.1.0/ny2027-pos-1.1.0.apk",
+  "sha256": "1ef0f9f9176535974e36f291896a485562d634fee939a39acf570d826b09611d",
+  "notes": "NY2027 POS v1.1.0 — slip แสดงช่องทางชำระในกรอบ ยอดรับเงินและเงินทอน (เงินสด)"
 }
