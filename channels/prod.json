@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.2.1/ny2027-pos-1.2.1.apk",
-  "sha256": "f90d5e2368807e4b5aaec5a13ae0a89c03dfc0b99c63d605d58264377ac4c81d",
-  "notes": "NY2027 POS v1.2.1 — หน้าคิวเหลือปุ่มจัดส่งแล้วปุ่มเดียว (เห็นเต็มจอ), พิมพ์ซ้ำที่หน้าสถานะ, แจ้งของหมดโดยกดที่รายการสินค้า"
+  "version": "1.2.2",
+  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.2.2/ny2027-pos-1.2.2.apk",
+  "sha256": "6ebbea8ba620eec5a90272eac0a094ec193b00a9a89daa533568338c32fe3a23",
+  "notes": "NY2027 POS v1.2.2 — หัวแอป: ป้ายการเชื่อมต่อไม่ทับชื่องานและวันที่เมื่อชื่องานยาว"
 }
