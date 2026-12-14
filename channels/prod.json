@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.1.0/ny2027-pos-1.1.0.apk",
-  "sha256": "1ef0f9f9176535974e36f291896a485562d634fee939a39acf570d826b09611d",
-  "notes": "NY2027 POS v1.1.0 — slip แสดงช่องทางชำระในกรอบ ยอดรับเงินและเงินทอน (เงินสด)"
+  "version": "1.2.0",
+  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.2.0/ny2027-pos-1.2.0.apk",
+  "sha256": "4603dd4e8aa686f2f15315a0c85b3bd4c97e24b7b6e339e50c6704a43091ce77",
+  "notes": "NY2027 POS v1.2.0 — สถานะคิวของบูธ + เวลาอัปเดตล่าสุด, หน้าสถานะกรองตามสถานะ, พิมพ์ซ้ำจากรายการ, หัวแอปรูปงาน"
 }
