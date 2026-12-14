@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.2.2/ny2027-pos-1.2.2.apk",
-  "sha256": "6ebbea8ba620eec5a90272eac0a094ec193b00a9a89daa533568338c32fe3a23",
-  "notes": "NY2027 POS v1.2.2 — หัวแอป: ป้ายการเชื่อมต่อไม่ทับชื่องานและวันที่เมื่อชื่องานยาว"
+  "version": "1.2.3",
+  "url": "https://github.com/asrth/ny2027-releases/releases/download/v1.2.3/ny2027-pos-1.2.3.apk",
+  "sha256": "5a5e8c85b3a35a306aa2e8f236e509f0a96df3b6aeefc47a2d56fc4c80b69cda",
+  "notes": "NY2027 POS v1.2.3 — หน้าสถานะแสดงทีละ 10 ใบ มีปุ่มก่อนหน้า / ถัดไป"
 }
